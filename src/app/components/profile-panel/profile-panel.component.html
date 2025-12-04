@@ -1,0 +1,17 @@
+<div class="profile" *ngIf="user">
+  <img [src]="user.avatar_url" class="avatar">
+
+  <h2>{{ user.name }}</h2>
+  <p class="username">@{{ user.login }}</p>
+
+  <p>{{ user.bio }}</p>
+
+  <p>{{ user.location }}</p>
+
+  <p>
+    <strong>{{ user.followers }}</strong> Followers ·
+    <strong>{{ user.following }}</strong> Following
+  </p>
+
+  <a [href]="user.html_url" target="_blank">View GitHub</a>
+</div>

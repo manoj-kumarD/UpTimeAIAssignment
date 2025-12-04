@@ -1,0 +1,26 @@
+.tabs {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 16px;
+  flex-wrap: wrap; 
+}
+
+.tabs button {
+  border: none;
+  background: none;
+  padding: 6px 0;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.tabs button.active {
+  border-bottom: 3px solid #0366d6;
+  font-weight: 600;
+}
+
+.repo-card, .project-card, .package-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}

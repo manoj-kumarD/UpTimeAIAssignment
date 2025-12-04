@@ -1,0 +1,34 @@
+<div class="tabs">
+  <button (click)="select('repositories')" [class.active]="active === 'repositories'">Repositories</button>
+  <button (click)="select('projects')" [class.active]="active === 'projects'">Projects</button>
+  <button (click)="select('packages')" [class.active]="active === 'packages'">Packages</button>
+</div>
+
+<div class="content">
+
+  <div *ngIf="active === 'repositories'">
+    <div class="repo-card" *ngFor="let repo of repositories">
+      <h3>{{ repo.name }}</h3>
+      <p>{{ repo.description }}</p>
+      <span>{{ repo.language }}</span> ·
+      <span>⭐ {{ repo.stars }}</span> ·
+      <span>{{ repo.updated }}</span>
+    </div>
+  </div>
+
+  <div *ngIf="active === 'projects'">
+    <div class="project-card" *ngFor="let p of projects">
+      <h3>{{ p.title }}</h3>
+      <p>{{ p.description }}</p>
+      <span>{{ p.tag }}</span>
+    </div>
+  </div>
+
+  <div *ngIf="active === 'packages'">
+    <div class="package-card" *ngFor="let pkg of packages">
+      <h3>{{ pkg.name }}</h3>
+      <p>{{ pkg.description }}</p>
+      <span>{{ pkg.version }}</span>
+    </div>
+  </div>
+</div>
